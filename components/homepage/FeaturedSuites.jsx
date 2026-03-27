@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-// import Image from "next/image"; // Uncomment when adding real images
+import Image from "next/image"; // Uncomment when adding real images
 
 export default function FeaturedSuites() {
     const suites = [
